@@ -81,12 +81,14 @@ return results;
 
 
 def get_output_dir():
-    """Trả về thư mục chứa exe (khi đóng gói) hoặc thư mục script (khi chạy Python)."""
+    """Lưu file đáp án vào thư mục DapAn/ cạnh file exe."""
     if getattr(sys, "frozen", False):
-        # Đang chạy từ file exe (PyInstaller)
-        return os.path.dirname(sys.executable)
-    # Đang chạy từ source Python
-    return os.path.dirname(os.path.abspath(__file__))
+        base = os.path.dirname(sys.executable)
+    else:
+        base = os.path.dirname(os.path.abspath(__file__))
+    folder = os.path.join(base, "DapAn")
+    os.makedirs(folder, exist_ok=True)
+    return folder
 
 
 class QuizScraperApp:
