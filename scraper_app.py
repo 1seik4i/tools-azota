@@ -80,10 +80,7 @@ return results;
 
 
 def get_output_dir():
-    base   = os.path.dirname(os.path.abspath(__file__))
-    folder = os.path.join(base, "DapAn")
-    os.makedirs(folder, exist_ok=True)
-    return folder
+    return os.path.dirname(os.path.abspath(__file__))
 
 
 class QuizScraperApp:

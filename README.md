@@ -70,13 +70,12 @@ Tool tự động:
 
 ### Bước 4 — Xem file đáp án
 
-File lưu tự động vào thư mục **`DapAn\`** cạnh file exe:
+File lưu tự động **cạnh file exe**:
 
 ```
 Azota_Scraper.exe
-DapAn\
-├── Kiem_tra_Lich_su_Chuong_3.txt
-└── Bai_thi_Dia_ly.txt
+Kiem_tra_Lich_su_Chuong_3.txt
+Bai_thi_Dia_ly.txt
 ```
 
 **Ví dụ nội dung file:**
